@@ -1,0 +1,10 @@
+PORTAL REVITALISASI SMA NEGERI 1 AESESA 2026
+
+1. Buat repository Public bernama revitalisasi-sman1aesesa di GitHub.
+2. Upload index.html, logo.svg, preview.jpg, dan .nojekyll ke root repository (bukan di subfolder).
+3. Di index.html, cari meta og:url dan og:image. Hapus pembuka/penutup komentar HTML di sekeliling kedua tag dan ganti NAMA-AKUN dengan username GitHub Anda. Jika nama repo berbeda, ganti juga nama repo pada kedua URL. Commit perubahan.
+4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Setelah Pages aktif, buka URL yang ditampilkan oleh GitHub. Bagikan URL Pages ini ke WhatsApp, bukan URL Apps Script. Preview dapat bergantung pada cache dan crawler WhatsApp.
+6. Untuk logo resmi, upload file logo.png, lalu ganti src="logo.svg" menjadi src="logo.png" dan sesuaikan alt di index.html. logo.svg saat ini hanya placeholder, bukan logo sekolah resmi.
+7. Cari const LINKS di bagian bawah index.html. Isi URL HTTPS untuk bendahara, praRevit, panduan, laporan, dan notulen. URL foto sudah diisi. Menu tanpa URL ditandai Belum terhubung.
+8. Portal publik tidak memberikan hak akses ke dokumen. Pastikan setiap tujuan, khususnya bendahara, memiliki izin Google Drive yang sesuai. Jangan simpan data rahasia dalam repository publik. Web App foto masih mengikuti pengaturan login/deployment Apps Script yang berlaku.
