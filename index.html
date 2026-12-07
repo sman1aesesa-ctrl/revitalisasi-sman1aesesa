@@ -87,9 +87,9 @@
     }
     @media (prefers-reduced-motion: reduce) { .menu { transition: none; } }
   
-/* Global fixed background — Revitalisasi 2026 */
-html { background-color: #f2f6f4; }
-body { background: transparent; isolation: isolate; min-height: 100vh; }
+/* Shared Revitalisasi layout — centered, responsive, fixed image. */
+html { background: #f2f6f4; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; background: transparent; isolation: isolate; }
 body::before {
   content: "";
   position: fixed;
@@ -97,16 +97,25 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background-color: #f2f6f4;
-  background-image: linear-gradient(rgba(242,246,244,.56), rgba(242,246,244,.56)), url("https://sman1aesesa-ctrl.github.io/revitalisasi-sman1aesesa/bc.jpeg");
+  background-image: linear-gradient(rgba(242,246,244,.36), rgba(242,246,244,.36)), url("https://sman1aesesa-ctrl.github.io/revitalisasi-sman1aesesa/bc.jpeg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media print { body::before { display: none !important; } }
+main { width: 100%; max-width: 1180px; margin-inline: auto; padding: 18px; }
+main > header { background: rgba(255,255,255,.90); border: 1px solid #dce6e0; border-radius: 16px; padding: 14px; }
+main > .panel { background: rgba(255,255,255,.95); }
+main > footer { background: rgba(255,255,255,.90); border-radius: 9px; padding: 8px; }
+@media (max-width: 600px) { main { padding: 10px; } main > header { padding: 12px; } }
+@media print {
+  body::before { display: none !important; }
+  main > header, main > .panel, main > footer { background: #fff; }
+}
 
-/* Light backing for text outside the menu cards. */
-main > header { background: rgba(242,246,244,.86); border-radius: 18px; padding: 20px 12px; }
-main > footer { background: rgba(242,246,244,.9); border-radius: 10px; padding: 12px; }
+/* Preserve the portal two-column layout and vertical spacing. */
+main { padding-top: 30px; padding-bottom: 24px; }
+main > header { padding: 20px 12px; }
+@media(max-width:600px){main{padding:18px 10px 14px;}}
 
 </style>
 </head>
@@ -161,7 +170,7 @@ main > footer { background: rgba(242,246,244,.9); border-radius: 10px; padding: 
   // Isi URL Web App Administrator resmi yang berakhiran /exec.
   const LINKS = {
     bendahara: 'https://script.google.com/macros/s/AKfycbxVbR5uBFSdHpqkeS-3NFvQ7q5lGZ6ZHmcRddjmPu_VvoE4gKoQDK6NLKeixkucB-mg/exec',
-    korlap: 'https://script.google.com/macros/s/AKfycbx6MMHstwE8w2LPScP9OW854vvC1S38IhDFQmEX0yFM23WmPvNap_qEauoYCMAXcflpKQ/exec',
+    korlap: 'https://script.google.com/macros/s/AKfycbynD8pmXOlKuM5u_4-zHcsY70mFUvKyUMAJvP3qH7pGP7c69bwbWMlCZ75zR44MIOx2QQ/exec',
     panduan: '',
     foto: 'https://script.google.com/macros/s/AKfycbwupyp5e07xaT0XsnkbJsjFXd8FZ32IAnLn_ec5WIH-Tyv8mcib1nR6AQJhXHM0Erzo/exec',
     laporan: '',
