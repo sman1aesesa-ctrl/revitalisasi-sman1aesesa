@@ -86,7 +86,29 @@
       footer { margin-top: 24px; }
     }
     @media (prefers-reduced-motion: reduce) { .menu { transition: none; } }
-  </style>
+  
+/* Global fixed background — Revitalisasi 2026 */
+html { background-color: #f2f6f4; }
+body { background: transparent; isolation: isolate; min-height: 100vh; }
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: #f2f6f4;
+  background-image: linear-gradient(rgba(242,246,244,.56), rgba(242,246,244,.56)), url("https://sman1aesesa-ctrl.github.io/revitalisasi-sman1aesesa/bc.jpeg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media print { body::before { display: none !important; } }
+
+/* Light backing for text outside the menu cards. */
+main > header { background: rgba(242,246,244,.86); border-radius: 18px; padding: 20px 12px; }
+main > footer { background: rgba(242,246,244,.9); border-radius: 10px; padding: 12px; }
+
+</style>
 </head>
 <body>
 <main>
